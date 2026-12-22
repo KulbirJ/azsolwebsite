@@ -1,8 +1,9 @@
 ---
 title: "Beyond Tool Comparison: The IAM Architecture Decision Matrix"
 date: "2026-05-28T06:00:00.000Z"
-excerpt: "Last year I was asked to review the identity architecture for a mid-size enterprise. About 3,000 employees, a solid Azure footprint, Oracle HCM for HR…"
-image: "/uploads/Identity_7e82dbce13.jpg"
+excerpt: "Most teams pick an IAM tool before they settle their identity architecture, and the gaps show up when it is expensive to change course. Here are the questions to answer before you compare vendors."
+topic: "Identity"
+series: "Identity architecture"
 ---
 Last year I was asked to review the identity architecture for a mid-size enterprise. About 3,000 employees, a solid Azure footprint, Oracle HCM for HR, and a growing list of SaaS tools the business had picked up over time.
 
@@ -62,7 +63,7 @@ The question I ask now when reviewing an architecture is: "What would it take to
 
 A real example from my own work: CyberArk PIM alongside Entra ID is a step toward fabric thinking. PAM sits above the individual platforms and governs privileged access regardless of whether the target is Azure, on-prem, or Oracle. That's one control domain with unified visibility. But if Oracle HCM is running its own access governance separately, you have a fabric in one lane and a point solution in another in the same organization.
 
-![image1.png](/uploads/image1_13e2e4519c.png)
+![Point solutions versus an identity fabric. With point solutions, Entra ID, AWS IAM and Oracle IAM each carry their own policy. With a fabric, one unified governance layer sits above all three and policy flows through every tool.](/uploads/image1_13e2e4519c.webp)
 
 ## Not all identity is the same
 
@@ -172,11 +173,11 @@ Access review labor: quarterly certification across eight systems, if done manua
 
 A rough breakdown I use
 
-![image2.png](/uploads/image2_1b06a258df.png)
+![A rough split of total IAM cost. Licensing is 30 to 50 percent, integration build is 20 to 30 percent and operations is 30 to 40 percent. Total cost is typically two to three times the licensing number.](/uploads/image2_1b06a258df.webp)
 
 The operational percentage goes up every time you add a new platform or SaaS app. That's worth knowing before you commit to an architecture that requires six custom integrations.
 
-**What's coming next**
+## What's coming next
 
 Over the next few weeks I'm working through the rest of this topic specifically the five identity architecture patterns I keep seeing across organizations, and how to figure out which one you're actually in (versus which one you think you're in).
 
@@ -186,6 +187,6 @@ The goal across all of it is the same: architecture-first thinking, before the v
 
 If any of this maps to something you're working through, I'd genuinely like to hear what's tricky about it in your environment. That conversation shapes where this series goes.
 
-\--
+---
 
 Disclosure : _This is part of a series on IAM architecture across multi-cloud and SaaS environments. Views are my own, and expanded on what I have learned with practical field experience and ongoing technical research . To structure this content and optimize my learning workflow, I utilized Claude as an AI research and organization assistant_

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" font-family="Geist, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Pattern 2: Mesh</title>
+<desc id="d">Four systems each own part of identity and sync with each other in both directions, so conflicts have no agreed winner.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1b55b8"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#a33b12"/></marker></defs>
+<rect width="1200" height="620" fill="#ffffff"/>
+<text x="48" y="62" font-size="32" font-weight="600" fill="#0b1424" text-anchor="start">Pattern 2: Mesh</text>
+<line x1="372" y1="165" x2="828" y2="165" stroke="#1b55b8" stroke-width="2.5" marker-end="url(#a)" marker-start="url(#a)"/>
+<line x1="372" y1="445" x2="828" y2="445" stroke="#1b55b8" stroke-width="2.5" marker-end="url(#a)" marker-start="url(#a)"/>
+<line x1="240" y1="212" x2="240" y2="398" stroke="#1b55b8" stroke-width="2.5" marker-end="url(#a)" marker-start="url(#a)"/>
+<line x1="960" y1="212" x2="960" y2="398" stroke="#1b55b8" stroke-width="2.5" marker-end="url(#a)" marker-start="url(#a)"/>
+<line x1="372" y1="205" x2="828" y2="405" stroke="#a33b12" stroke-width="2.5" marker-end="url(#aw)" marker-start="url(#aw)"/>
+<line x1="372" y1="405" x2="828" y2="205" stroke="#a33b12" stroke-width="2.5" marker-end="url(#aw)" marker-start="url(#aw)"/>
+<rect x="110" y="120" width="260" height="90" rx="6" fill="#e6eefb" stroke="#1b55b8" stroke-width="2"/>
+<text x="240" y="173" font-size="23" font-weight="600" fill="#0b1424" text-anchor="middle">Entra ID</text>
+<rect x="830" y="120" width="260" height="90" rx="6" fill="#e6eefb" stroke="#1b55b8" stroke-width="2"/>
+<text x="960" y="173" font-size="23" font-weight="600" fill="#0b1424" text-anchor="middle">Workday</text>
+<rect x="110" y="400" width="260" height="90" rx="6" fill="#e6eefb" stroke="#1b55b8" stroke-width="2"/>
+<text x="240" y="453" font-size="23" font-weight="600" fill="#0b1424" text-anchor="middle">AWS</text>
+<rect x="830" y="400" width="260" height="90" rx="6" fill="#e6eefb" stroke="#1b55b8" stroke-width="2"/>
+<text x="960" y="453" font-size="23" font-weight="600" fill="#0b1424" text-anchor="middle">SaaS apps</text>
+<rect x="480" y="262" width="240" height="86" rx="6" fill="#fdeee7" stroke="#a33b12" stroke-width="2"/>
+<text x="600" y="299.5" font-size="23" font-weight="600" fill="#0b1424" text-anchor="middle">Conflict</text>
+<text x="600" y="326.5" font-size="20" font-weight="400" fill="#3c475a" text-anchor="middle">Which system wins?</text>
+<text x="48" y="570" font-size="22" font-weight="500" fill="#0b1424" text-anchor="start">Every arrow is a two-way sync. Whoever updated last usually wins.</text>
+</svg>

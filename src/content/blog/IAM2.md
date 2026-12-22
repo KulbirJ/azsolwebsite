@@ -1,8 +1,9 @@
 ---
 title: "The Five Patterns of Cross-Cloud Identity (And Why You're Probably Not in the One You Think)"
 date: "2026-06-12T06:00:00.000Z"
-excerpt: "Ask a room of engineers to name their identity architecture and you'll usually get a confident answer. \"Hub and spoke. Entra is our source of truth.\" …"
-image: "/uploads/grok_ac3b5653_0750_4cd9_b444_ac4a8312af90_2765a92c88.jpg"
+excerpt: "Most organizations run one of five identity patterns, and the one on the whiteboard is often not the one in production. Four questions will show you which pattern you really operate."
+topic: "Identity"
+series: "Identity architecture"
 ---
 Ask a room of engineers to name their identity architecture and you'll usually get a confident answer. "Hub and spoke. Entra is our source of truth."
 
@@ -16,9 +17,9 @@ What I keep finding is that most organizations are running one of five identity 
 
 This is the second piece in a series on identity architecture across multi-cloud and SAAS environments. The first made the case for thinking about architecture before tools. This one is about figuring out which architecture you actually have and not the one you meant to build.
 
-**\---**
+---
 
-### Your architecture is what your systems do, not what your diagram says
+## Your architecture is what your systems do, not what your diagram says
 
 Before I walk through the five patterns, here's a lens.
 
@@ -34,11 +35,11 @@ There are four questions that tell you what you actually operate. The useful thi
 
 Hold those four questions in mind as you read the patterns. You'll probably recognize your environment in more than one, and that's the first clue that the gap is real.
 
-**\---**
+---
 
-### The five patterns
+## The five patterns
 
-### Pattern 1 Hub & Spoke
+### Pattern 1: Hub & Spoke
 
 **On paper:** One authoritative system. Everything federates through it. Entra ID, or Okta, sits at the centre, and every app and platform connects back to it. Clean. Central. One access review to rule them all.
 
@@ -46,9 +47,9 @@ Hold those four questions in mind as you read the patterns. You'll probably reco
 
 **The tell:** If you have an AWS account your hub doesn't know about, you're not Hub & Spoke anymore. You just haven't redrawn the diagram.
 
-![Hubandsple.jpg](/uploads/Hubandsple_9d5e9f2596.jpg)
+![Pattern 1, hub and spoke. A central hub, Entra ID or Okta, connects to AWS, databases, SaaS apps, user accounts and on-premises apps. A shadow AWS account sits outside with no link to the hub.](/diagrams/identity-hub-and-spoke.svg)
 
-### Pattern 2 Mesh
+### Pattern 2: Mesh
 
 **On paper:** Distributed authority. Each platform owns its piece, and systems synchronise with each other peer-to-peer. No single point of failure. Resilient by design.
 
@@ -56,9 +57,9 @@ Hold those four questions in mind as you read the patterns. You'll probably reco
 
 **The tell:** If your answer to "which system wins?" is "it depends who you ask," you're running a mesh you didn't design.
 
-![Mesh.jpg](/uploads/Mesh_cc54bf5e81.jpg)
+![Pattern 2, mesh. Entra ID, Workday, AWS and SaaS apps all sync with each other in both directions, and conflicts have no agreed winner.](/diagrams/identity-mesh.svg)
 
-### Pattern 3 Workload-First
+### Pattern 3: Workload-First
 
 **On paper:** Machine identity leads. Service principals, assumable roles, workload federation. Humans are the secondary case, federated in when they need console access.
 
@@ -66,9 +67,9 @@ Hold those four questions in mind as you read the patterns. You'll probably reco
 
 **The tell:** If your engineers set up their own cloud access because corporate IAM didn't fit, your workload identity already left the building.
 
-![workload first.jpg](/uploads/workload_first_edd6a4fc15.jpg)
+![Pattern 3, workload-first. Service principals, assumable roles and workload federation reach the cloud directly. Human users are federated in for console access, and HR and corporate IT cannot see or govern the domain.](/diagrams/identity-workload-first.svg)
 
-### Pattern 4 SAAS-as-Source
+### Pattern 4: SAAS-as-Source
 
 **On paper:** A SAAS platform such as Workday, Salesforce, SAP SuccessFactors is the identity authority. It owns the system of record, and everything downstream consumes from it.
 
@@ -76,9 +77,9 @@ Hold those four questions in mind as you read the patterns. You'll probably reco
 
 **The tell:** If HR changes a title in Workday and three systems update by morning, Workday is your identity authority whether IT signed off on that or not.
 
-![saasasservice.jpg](/uploads/saasasservice_cdf58fa2e7.jpg)
+![Pattern 4, SaaS as source. Workday is the system of record, and its changes flow down to Entra ID, AWS, databases and other SaaS apps.](/diagrams/identity-saas-as-source.svg)
 
-### Pattern 5 Layered
+### Pattern 5: Layered
 
 **On paper:** Different platforms own different domains, deliberately stacked. Entra for corporate identity. A cloud IAM for infrastructure. An enterprise IAM for legacy applications. Each layer is good at its job.
 
@@ -86,9 +87,9 @@ Hold those four questions in mind as you read the patterns. You'll probably reco
 
 **The tell:** Nobody designs Layered. You wake up in it. The real question is whether you operate it deliberately or keep pretending you're still Hub & Spoke.
 
-![layered.jpg](/uploads/layered_2e0ea4fd02.jpg)
+![Pattern 5, layered. Corporate identity, cloud infrastructure and legacy apps are three stacked domains, joined at each seam by glue code.](/diagrams/identity-layered.svg)
 
-### Why the gap exists
+## Why the gap exists
 
 Here's why the distance between intended and actual is so common: architecture changes in small steps, but nobody redraws the map for a small step.
 
@@ -98,9 +99,9 @@ But stack four or five reasonable decisions on top of each other and the diagram
 
 That's why the diagnostic matters more than the design intent. Your real pattern is the sum of every small decision you've made since the last time anyone looked at the whole picture. Not the shape you drew on day one.
 
-![TheGap.jpg](/uploads/The_Gap_c7b7f5ae00.jpg)
+![The gap between intended and actual architecture. A clean hub and spoke design on the left turns into a tangle of shadow IAM, legacy directories and SaaS point solutions on the right as small decisions add up.](/uploads/The_Gap_c7b7f5ae00.webp)
 
-### A pattern worth looking at closely: hybrid Azure and OCI
+## A pattern worth looking at closely: hybrid Azure and OCI
 
 Let me get specific about one situation I keep running into, because it lands squarely in Pattern 5 and not by accident.
 
@@ -116,7 +117,7 @@ The healthier move is to admit the pattern out loud. You're Layered. So operate 
 
 Layered by necessity is completely fine. Plenty of strong architectures are Layered because the environment genuinely requires it. Layered in denial is where the problems come from. The difference is entirely whether you've named it.
 
-### So which one are you?
+## So which one are you?
 
 I'm not going to tell you which pattern is best, because there isn't one. Hub & Spoke is exactly right for some organisations. Layered is unavoidable for others. The patterns aren't good or bad, they're matched or mismatched to the reality you're actually operating in.
 
@@ -128,6 +129,6 @@ The answers will tell you which pattern you're genuinely operating. And if that 
 
 Next in the series, I want to get into how the individual platforms handle all of this differently; what Entra ID, AWS IAM, and Oracle IAM each do well, and where each one quietly hands the problem back to you.
 
-**\---**
+---
 
 Disclosure : _This is part of a series on IAM architecture across multi-cloud and SaaS environments. Views are my own, and expanded on what I have learned with practical field experience and ongoing technical research . To structure this content and optimize my learning workflow, I utilized Claude as an AI research and organization assistant_

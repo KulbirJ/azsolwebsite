@@ -2,6 +2,7 @@
 title: "What Entra ID Will Never Give You Back"
 date: "2026-09-11T00:00:00.000Z"
 excerpt: "Entra ID has a recycle bin. It is narrow, it is short, and most of what matters to you is not in it. Here is what dies the moment an administrator clicks delete, and what to engineer before it happens."
+topic: "Identity"
 image: "/uploads/entra-deletions-hero.jpg"
 stats:
   - value: "30 days"
@@ -46,7 +47,7 @@ This is the table worth pinning above your change-approval process. Everything i
 
 Soft-deleted objects keep their original object ID and their properties. **That single fact is why a restore is clean and a recreation never is**, and it is the hinge that the next three sections turn on.
 
-![Soft delete versus hard delete in Entra ID. Seven object types are recoverable for 30 days, while device objects, distribution groups, custom directory roles, role assignments, access packages, Terms of Use and the authentication methods policy are gone instantly.](/uploads/entra-deletions-fig1.jpg)
+![Soft delete versus hard delete in Entra ID. Seven object types are recoverable for 30 days, while device objects, distribution groups, custom directory roles, role assignments, access packages, Terms of Use and the authentication methods policy are gone instantly.](/uploads/entra-deletions-fig1.webp)
 
 
 > Entra recoverability behaviour changes often. This reflects the platform as of September 2026. Verify against Microsoft Learn, "Recover from deletions in Microsoft Entra ID," before you build a recovery runbook on top of it.
@@ -67,7 +68,7 @@ Either way, every SharePoint ACL, Exchange delegation, Teams membership, app rol
 
 **Make "check the deleted users list first" a mandatory, blocking step in the account creation runbook.** It is the cheapest control in this article.
 
-![Recreating an account is not a restore. The original object ID still holds group memberships, licenses, authentication methods, Intune ownership, mailbox, OneDrive, SharePoint ACLs and app roles, while the new account has none of them and its duplicate UPN blocks the restore.](/uploads/entra-deletions-fig2.jpg)
+![Recreating an account is not a restore. The original object ID still holds group memberships, licenses, authentication methods, Intune ownership, mailbox, OneDrive, SharePoint ACLs and app roles, while the new account has none of them and its duplicate UPN blocks the restore.](/uploads/entra-deletions-fig2.webp)
 
 
 ## Which deletion destroys data, not just access?
@@ -81,7 +82,7 @@ Two controls, both worth doing before your next cleanup cycle:
 - **Export BitLocker recovery keys** to a separate protected store, on a schedule, independent of Entra.
 - **Set the stale-device threshold** well beyond the longest realistic offline period, including parental and medical leave.
 
-![A device object holds the BitLocker recovery key, the Windows LAPS password and the Windows Hello for Business registration. Hard delete destroys all three and leaves the BitLocker recovery prompt with no key available.](/uploads/entra-deletions-fig3.jpg)
+![A device object holds the BitLocker recovery key, the Windows LAPS password and the Windows Hello for Business registration. Hard delete destroys all three and leaves the BitLocker recovery prompt with no key available.](/uploads/entra-deletions-fig3.webp)
 
 
 ## What happens when the deleted object is a group?
@@ -107,7 +108,7 @@ There is a subtler failure inside the window too. **Restoring a policy restores 
 
 Tenant-wide singleton configuration is the most consequential version of this problem. The Authentication Methods policy, cross-tenant access settings, authentication strengths, user settings, and external collaboration settings are single tenant-level objects. **There is no delete event to recycle and no version history, so a change simply overwrites the prior state.** Turning off a method restriction, loosening guest invitation permissions, or relaxing a cross-tenant inbound trust changes the posture of every user at once, silently.
 
-![Timeline of a deleted Conditional Access policy. Nothing breaks on day zero, users keep working normally through days 7 to 30, and discovery arrives at day 90 or later when the 30-day restore window has already closed.](/uploads/entra-deletions-fig4.jpg)
+![Timeline of a deleted Conditional Access policy. Nothing breaks on day zero, users keep working normally through days 7 to 30, and discovery arrives at day 90 or later when the 30-day restore window has already closed.](/uploads/entra-deletions-fig4.webp)
 
 
 ## What about privileged access, governance, and break glass?
@@ -153,7 +154,7 @@ Then fund these. They are the ones that actually give you a rollback.
 | Add a weekly review of the soft-deleted objects list with defined restore criteria | IAM Operations | Catches deletions before the 30-day cliff |
 
 
-![Engineering recoverability. Export the Entra tenant on a schedule with Microsoft365DSC or Entra Exporter into a Git repo, diff against a known-good baseline behind a pull-request review gate, then restore and apply after approval.](/uploads/entra-deletions-fig5.jpg)
+![Engineering recoverability. Export the Entra tenant on a schedule with Microsoft365DSC or Entra Exporter into a Git repo, diff against a known-good baseline behind a pull-request review gate, then restore and apply after approval.](/uploads/entra-deletions-fig5.webp)
 
 **Framework alignment**, for the version of this conversation you have with an auditor:
 

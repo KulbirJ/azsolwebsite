@@ -1,6 +1,6 @@
 # AZ Solutions
 
-Next.js static site (App Router, static export) for azsol.ca — cybersecurity consulting
+Next.js static site (App Router, static export) for azsol.ca, a cybersecurity consulting
 site with a blog.
 
 ## Getting started
@@ -20,16 +20,24 @@ Add a Markdown file to `src/content/blog/<slug>.md` with frontmatter:
 ---
 title: "Post title"
 date: "2026-07-08T00:00:00.000Z"
-excerpt: "One or two sentence summary shown on the blog feed card."
-image: "/uploads/your-image.jpg"
+excerpt: "One or two sentence summary. Shown on cards, under the title and in link previews."
+topic: "Identity"
 ---
 Post body in Markdown goes here.
+
+## Second-level headings fill the contents list
 
 > Blockquotes render as styled pullquotes.
 ```
 
-Optionally add a `stats` array to the frontmatter to show a key-stat band at the top of
-the post:
+Optional frontmatter:
+
+- `topic`: groups the post on the Writing page. Current topics are Identity, AI security and
+  Infrastructure. A new name creates a new topic page.
+- `series`: posts with the same series name link to each other at the end of the article.
+- `image`: a cover used on the home page and in link previews. It isn't shown in the article.
+  Without one, a preview card with the title is generated at build time.
+- `stats`: a key-number band at the top of the post:
 
 ```yaml
 stats:
@@ -39,7 +47,21 @@ stats:
     label: "Annual cost at scale"
 ```
 
-Images referenced in posts should live under `public/uploads/`.
+Article numbers come from publication order. Start section headings at `##`, because the title
+is already the page's main heading. Describe every image in its alt text.
+
+Images referenced in posts should live under `public/uploads/`. The redrawn diagrams are plain SVG
+files in `public/diagrams/`.
+
+## Tools and services
+
+Tools live in `src/content/products/` and keep their `/products/` addresses. Services are listed in
+`src/lib/services.ts`. Site-wide links, including the contact link, are in `src/lib/site.ts`.
+
+## Colours
+
+Light and dark colours are defined once, at the top of `src/app/globals.css`. The site follows the
+visitor's device setting until they use the switch in the header.
 
 ## Build
 

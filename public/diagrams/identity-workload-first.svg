@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" font-family="Geist, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Pattern 3: Workload-first</title>
+<desc id="d">Workload identities lead and reach cloud resources directly. Human users are federated in as the secondary case.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1b55b8"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#a33b12"/></marker></defs>
+<rect width="1200" height="620" fill="#ffffff"/>
+<text x="48" y="62" font-size="32" font-weight="600" fill="#0b1424" text-anchor="start">Pattern 3: Workload-first</text>
+<rect x="48" y="104" width="700" height="410" rx="6" fill="#ffffff" stroke="#1b55b8" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="72" y="142" font-size="22" font-weight="600" fill="#1b55b8" text-anchor="start">Built by engineering: workload identity leads</text>
+<rect x="76" y="170" width="300" height="86" rx="6" fill="#e6eefb" stroke="#1b55b8" stroke-width="2"/>
+<text x="226" y="221" font-size="23" font-weight="600" fill="#0b1424" text-anchor="middle">Service principals</text>
+<rect x="76" y="280" width="300" height="86" rx="6" fill="#e6eefb" stroke="#1b55b8" stroke-width="2"/>
+<text x="226" y="331" font-size="23" font-weight="600" fill="#0b1424" text-anchor="middle">Assumable roles</text>
+<rect x="76" y="390" width="300" height="86" rx="6" fill="#e6eefb" stroke="#1b55b8" stroke-width="2"/>
+<text x="226" y="441" font-size="23" font-weight="600" fill="#0b1424" text-anchor="middle">Workload federation</text>
+<rect x="500" y="230" width="220" height="186" rx="6" fill="#e2f2f0" stroke="#0b6b63" stroke-width="2"/>
+<text x="610" y="304" font-size="23" font-weight="600" fill="#0b1424" text-anchor="middle">Cloud</text>
+<text x="610" y="331" font-size="20" font-weight="400" fill="#3c475a" text-anchor="middle">servers, pipelines,</text>
+<text x="610" y="358" font-size="20" font-weight="400" fill="#3c475a" text-anchor="middle">automation</text>
+<line x1="376" y1="213" x2="498" y2="275" stroke="#1b55b8" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="376" y1="323" x2="498" y2="323" stroke="#1b55b8" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="376" y1="433" x2="498" y2="371" stroke="#1b55b8" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="850" y="170" width="300" height="110" rx="6" fill="#f1f4f9" stroke="#aab6c9" stroke-width="2"/>
+<text x="1000" y="206" font-size="23" font-weight="600" fill="#0b1424" text-anchor="middle">Human users</text>
+<text x="1000" y="233" font-size="20" font-weight="400" fill="#3c475a" text-anchor="middle">Federated in when they</text>
+<text x="1000" y="260" font-size="20" font-weight="400" fill="#3c475a" text-anchor="middle">need console access</text>
+<rect x="850" y="370" width="300" height="110" rx="6" fill="#fdeee7" stroke="#a33b12" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="1000" y="406" font-size="23" font-weight="600" fill="#0b1424" text-anchor="middle">HR and corporate IT</text>
+<text x="1000" y="433" font-size="20" font-weight="400" fill="#3c475a" text-anchor="middle">Cannot see or govern</text>
+<text x="1000" y="460" font-size="20" font-weight="400" fill="#3c475a" text-anchor="middle">this identity domain</text>
+<line x1="850" y1="250" x2="722" y2="285" stroke="#1b55b8" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="48" y="572" font-size="22" font-weight="500" fill="#0b1424" text-anchor="start">If engineers built their own path in, workload identity has already left corporate IAM.</text>
+</svg>
