@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Geist, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">One agent, two governance planes</title>
+<desc id="d">The passport is governed by the identity team in Entra. The borrowed badge is governed by the data team in Purview and SharePoint. Each team sees only its half.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1b55b8"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#a33b12"/></marker></defs>
+<rect width="1200" height="660" fill="#ffffff"/>
+<text x="48" y="62" font-size="32" font-weight="600" fill="#0b1424" text-anchor="start">One agent, two governance planes</text>
+<rect x="48" y="104" width="540" height="410" rx="6" fill="#e6eefb" stroke="#1b55b8" stroke-width="2"/>
+<text x="76" y="150" font-size="28" font-weight="600" fill="#0b1424" text-anchor="start">The passport</text>
+<text x="76" y="184" font-size="21" font-weight="400" fill="#3c475a" text-anchor="start">The Agent ID, the agent's own identity</text>
+<text x="76" y="232" font-size="21" font-weight="600" fill="#1b55b8" text-anchor="start">Identity team, in Entra</text>
+<circle cx="84" cy="277" r="5" fill="#1b55b8"/>
+<text x="104" y="284" font-size="22" font-weight="400" fill="#0b1424" text-anchor="start">Agent registry</text>
+<circle cx="84" cy="323" r="5" fill="#1b55b8"/>
+<text x="104" y="330" font-size="22" font-weight="400" fill="#0b1424" text-anchor="start">Conditional Access</text>
+<circle cx="84" cy="369" r="5" fill="#1b55b8"/>
+<text x="104" y="376" font-size="22" font-weight="400" fill="#0b1424" text-anchor="start">ID Protection</text>
+<circle cx="84" cy="415" r="5" fill="#1b55b8"/>
+<text x="104" y="422" font-size="22" font-weight="400" fill="#0b1424" text-anchor="start">Sponsor and lifecycle</text>
+<circle cx="84" cy="461" r="5" fill="#1b55b8"/>
+<text x="104" y="468" font-size="22" font-weight="400" fill="#0b1424" text-anchor="start">API permissions on the Agent ID</text>
+<rect x="612" y="104" width="540" height="410" rx="6" fill="#e2f2f0" stroke="#0b6b63" stroke-width="2"/>
+<text x="640" y="150" font-size="28" font-weight="600" fill="#0b1424" text-anchor="start">The borrowed badge</text>
+<text x="640" y="184" font-size="21" font-weight="400" fill="#3c475a" text-anchor="start">The signed-in user the agent acts as</text>
+<text x="640" y="232" font-size="21" font-weight="600" fill="#0b6b63" text-anchor="start">Data team, in Purview and SharePoint</text>
+<circle cx="648" cy="277" r="5" fill="#0b6b63"/>
+<text x="668" y="284" font-size="22" font-weight="400" fill="#0b1424" text-anchor="start">DSPM for AI</text>
+<circle cx="648" cy="323" r="5" fill="#0b6b63"/>
+<text x="668" y="330" font-size="22" font-weight="400" fill="#0b1424" text-anchor="start">DLP for Copilot and sensitivity labels</text>
+<circle cx="648" cy="369" r="5" fill="#0b6b63"/>
+<text x="668" y="376" font-size="22" font-weight="400" fill="#0b1424" text-anchor="start">Oversharing assessment</text>
+<circle cx="648" cy="415" r="5" fill="#0b6b63"/>
+<text x="668" y="422" font-size="22" font-weight="400" fill="#0b1424" text-anchor="start">Restricted Content Discovery</text>
+<circle cx="648" cy="461" r="5" fill="#0b6b63"/>
+<text x="668" y="468" font-size="22" font-weight="400" fill="#0b1424" text-anchor="start">Fixing user permissions</text>
+<rect x="48" y="542" width="1104" height="70" rx="6" fill="#fdeee7" stroke="#a33b12" stroke-width="2"/>
+<text x="600" y="585" font-size="23" font-weight="600" fill="#a33b12" text-anchor="middle">Each team can sign off on its half without anyone seeing the whole agent.</text>
+</svg>

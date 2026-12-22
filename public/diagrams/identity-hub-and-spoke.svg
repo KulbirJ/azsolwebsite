@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" font-family="Geist, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Pattern 1: Hub and spoke</title>
+<desc id="d">One hub governs every connected system. A shadow AWS account sits outside it.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1b55b8"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#a33b12"/></marker></defs>
+<rect width="1200" height="620" fill="#ffffff"/>
+<text x="48" y="62" font-size="32" font-weight="600" fill="#0b1424" text-anchor="start">Pattern 1: Hub and spoke</text>
+<rect x="400" y="240" width="280" height="120" rx="6" fill="#e6eefb" stroke="#1b55b8" stroke-width="2"/>
+<text x="540" y="294.5" font-size="23" font-weight="600" fill="#0b1424" text-anchor="middle">Central hub</text>
+<text x="540" y="321.5" font-size="20" font-weight="400" fill="#3c475a" text-anchor="middle">Entra ID or Okta</text>
+<rect x="60" y="120" width="230" height="90" rx="6" fill="#f1f4f9" stroke="#aab6c9" stroke-width="2"/>
+<text x="175" y="173" font-size="23" font-weight="600" fill="#0b1424" text-anchor="middle">AWS</text>
+<rect x="60" y="390" width="230" height="90" rx="6" fill="#f1f4f9" stroke="#aab6c9" stroke-width="2"/>
+<text x="175" y="443" font-size="23" font-weight="600" fill="#0b1424" text-anchor="middle">Databases</text>
+<rect x="790" y="120" width="250" height="90" rx="6" fill="#f1f4f9" stroke="#aab6c9" stroke-width="2"/>
+<text x="915" y="173" font-size="23" font-weight="600" fill="#0b1424" text-anchor="middle">SaaS apps</text>
+<rect x="790" y="255" width="250" height="90" rx="6" fill="#f1f4f9" stroke="#aab6c9" stroke-width="2"/>
+<text x="915" y="308" font-size="23" font-weight="600" fill="#0b1424" text-anchor="middle">User accounts</text>
+<rect x="790" y="390" width="250" height="90" rx="6" fill="#f1f4f9" stroke="#aab6c9" stroke-width="2"/>
+<text x="915" y="443" font-size="23" font-weight="600" fill="#0b1424" text-anchor="middle">On-premises apps</text>
+<line x1="400" y1="265" x2="292" y2="190" stroke="#1b55b8" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="400" y1="335" x2="292" y2="410" stroke="#1b55b8" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="680" y1="265" x2="788" y2="180" stroke="#1b55b8" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="680" y1="300" x2="788" y2="300" stroke="#1b55b8" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="680" y1="335" x2="788" y2="420" stroke="#1b55b8" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="400" y="430" width="280" height="96" rx="6" fill="#fdeee7" stroke="#a33b12" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="540" y="472.5" font-size="23" font-weight="600" fill="#0b1424" text-anchor="middle">Shadow AWS account</text>
+<text x="540" y="499.5" font-size="20" font-weight="400" fill="#3c475a" text-anchor="middle">No link to the hub</text>
+<text x="48" y="582" font-size="22" font-weight="500" fill="#0b1424" text-anchor="start">If the hub does not know about an account, this is no longer hub and spoke.</text>
+</svg>

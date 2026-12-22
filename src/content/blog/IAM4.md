@@ -1,8 +1,9 @@
 ---
 title: "Every Copilot Agent Is Two Identities. You're Probably Only Governing One."
 date: "2026-06-24T06:00:00.000Z"
-excerpt: "Someone in finance built an agent last week. They used Copilot Studio, described what they wanted in plain language, connected it to SharePoint and th…"
-image: "/uploads/grok_f56d9280_14db_401e_af1a_108bf38555df_baf6bf77ff.jpg"
+excerpt: "A Copilot agent has its own identity in Entra, and it borrows the identity of the user it acts for. Most teams govern the first one. The second is where the risk lives."
+topic: "AI security"
+series: "Identity architecture"
 ---
 Someone in finance built an agent last week. They used Copilot Studio, described what they wanted in plain language, connected it to SharePoint and their mailbox, and published it. It took an afternoon. No app registration, no security review, no ticket.
 
@@ -26,7 +27,7 @@ Start by separating them clearly, because the whole problem comes from treating 
 
 **The borrowed badge.** When the agent uses a connector to read your SharePoint, pull your calendar, or send mail, most connectors authenticate on behalf of the signed-in user. In that moment the agent isn't acting as itself. It's acting as the user, carrying the user's permissions. The audit log even records the action as performed by the user, with the agent noted as context.
 
-![grok-31e40055-6143-4ae0-a56c-6345a1632e2d.jpg](/uploads/grok_31e40055_6143_4ae0_a56c_6345a1632e2d_5997bc9197.jpg)
+![Every agent has two identities. The Agent ID, or passport, is a service principal that authenticates the agent and is visible in Entra. The user, or borrowed badge, is who connectors act as, and it can reach everything that user can.](/uploads/grok_31e40055_6143_4ae0_a56c_6345a1632e2d_5997bc9197.webp)
 
 So ask a simple question, "what can this agent do?", and you get two different answers.
 
@@ -98,7 +99,7 @@ A backlog of barely-governable legacy agents, plus frictionless creation of new 
 
 ## How to actually govern both identities
 
-![grok-33773929-797a-4528-8c26-b9a456d59579.jpg](/uploads/grok_33773929_797a_4528_8c26_b9a456d59579_d7fa7dd313.jpg)
+![One agent, two governance planes. The identity team governs the passport in Entra with the agent registry, Conditional Access, ID Protection, sponsors and API permissions. The data team governs the borrowed badge in Purview and SharePoint with DSPM for AI, DLP for Copilot, oversharing assessment, Restricted Content Discovery and permission fixes.](/diagrams/agent-governance-planes.svg)
 
 The reassuring part is that none of this is exotic. The pieces exist. The work is switching them on, in two places, and not declaring victory after handling only the half you can see.
 

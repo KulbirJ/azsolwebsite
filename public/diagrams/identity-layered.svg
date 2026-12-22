@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" font-family="Geist, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Pattern 5: Layered</title>
+<desc id="d">Corporate, cloud and legacy identity each own a domain, joined by glue code at the seams.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1b55b8"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#a33b12"/></marker></defs>
+<rect width="1200" height="620" fill="#ffffff"/>
+<text x="48" y="62" font-size="32" font-weight="600" fill="#0b1424" text-anchor="start">Pattern 5: Layered</text>
+<rect x="48" y="104" width="1104" height="92" rx="6" fill="#e6eefb" stroke="#1b55b8" stroke-width="2"/>
+<text x="72" y="144.5" font-size="23" font-weight="600" fill="#0b1424" text-anchor="start">Corporate identity</text>
+<text x="72" y="171.5" font-size="20" font-weight="400" fill="#3c475a" text-anchor="start">Entra ID: employees, access policies, governance</text>
+<rect x="48" y="254" width="1104" height="92" rx="6" fill="#e2f2f0" stroke="#0b6b63" stroke-width="2"/>
+<text x="72" y="294.5" font-size="23" font-weight="600" fill="#0b1424" text-anchor="start">Cloud infrastructure</text>
+<text x="72" y="321.5" font-size="20" font-weight="400" fill="#3c475a" text-anchor="start">AWS IAM or OCI IAM: roles, service accounts, cloud resources</text>
+<rect x="48" y="404" width="1104" height="92" rx="6" fill="#f1f4f9" stroke="#aab6c9" stroke-width="2"/>
+<text x="72" y="444.5" font-size="23" font-weight="600" fill="#0b1424" text-anchor="start">Legacy and enterprise apps</text>
+<text x="72" y="471.5" font-size="20" font-weight="400" fill="#3c475a" text-anchor="start">Enterprise IAM: on-premises applications</text>
+<line x1="48" y1="225" x2="1152" y2="225" stroke="#a33b12" stroke-width="2" stroke-dasharray="8 6"/>
+<rect x="490" y="206" width="220" height="38" rx="6" fill="#fdeee7" stroke="#a33b12" stroke-width="2"/>
+<text x="600" y="232" font-size="20" font-weight="600" fill="#a33b12" text-anchor="middle">Seam: glue code</text>
+<line x1="48" y1="375" x2="1152" y2="375" stroke="#a33b12" stroke-width="2" stroke-dasharray="8 6"/>
+<rect x="490" y="356" width="220" height="38" rx="6" fill="#fdeee7" stroke="#a33b12" stroke-width="2"/>
+<text x="600" y="382" font-size="20" font-weight="600" fill="#a33b12" text-anchor="middle">Seam: glue code</text>
+<text x="48" y="572" font-size="22" font-weight="500" fill="#0b1424" text-anchor="start">Each layer does its job. The risk sits at the seams, so give each seam an owner.</text>
+</svg>

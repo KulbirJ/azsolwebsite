@@ -2,7 +2,6 @@
 title: "Conditional Access Policy Linter"
 date: "2026-07-25T00:00:00.000Z"
 excerpt: "Conditional Access as code: a read-only linter and drift detector for Microsoft Entra that tells you whether your policies actually enforce what you think they enforce, and what changed since your last review."
-image: "/uploads/locksauth_cab8d231f1.jpg"
 tag: "Identity Security"
 github: "https://github.com/KulbirJ/ca-policy-linter"
 language: "Python 3.12"

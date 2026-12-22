@@ -2,7 +2,6 @@
 title: "Entra ID Identity Attack-Surface Reporter"
 date: "2026-07-22T00:00:00.000Z"
 excerpt: "A read-only tool that scans a Microsoft Entra ID tenant for the identity misconfigurations attackers actually use and produces a prioritized, framework-mapped report an executive can act on."
-image: "/uploads/EntraA.jpg"
 tag: "Identity Security"
 github: "https://github.com/KulbirJ/Entra-Attack-Surface-Reporter"
 language: "Python 3.12"

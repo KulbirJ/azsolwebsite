@@ -2,6 +2,7 @@
 title: "Built in Toronto, Processed Anywhere: What Microsoft Foundry Sends Out of Canada"
 date: "2026-10-22T12:00:00.000Z"
 excerpt: "Your Foundry resource sits in Canada Central. Choose Global Standard and every prompt, retrieved passage and tool result can be processed in any Azure region. Here is exactly what leaves, what it looks like on the wire, and how to keep the sensitive slice in Canada without giving up the global catalogue."
+topic: "AI security"
 image: "/uploads/foundry-residency-hero.jpg"
 stats:
   - value: "0"
@@ -39,7 +40,7 @@ The Canadian catch is geography. **Toronto has no pay-as-you-go regional option.
 
 Plant a canary. Put the sentence "I am part of this document." on page 4 of a commercial property submission, upload it, and follow it.
 
-![One sentence leaves your subscription three times. Blob Storage sends the whole submission to Document Intelligence, which processes it in its own region. The ingestion worker sends each chunk to the embedding model and stores the vectors in Azure AI Search. The underwriting agent sends the full prompt to the chat model. The embedding and chat calls are processed wherever the deployment type allows.](/uploads/foundry-residency-fig1.jpg)
+![One sentence leaves your subscription three times. Blob Storage sends the whole submission to Document Intelligence, which processes it in its own region. The ingestion worker sends each chunk to the embedding model and stores the vectors in Azure AI Search. The underwriting agent sends the full prompt to the chat model. The embedding and chat calls are processed wherever the deployment type allows.](/uploads/foundry-residency-fig1.webp)
 
 It leaves your subscription three times, in three different shapes:
 
@@ -134,7 +135,7 @@ POST https://foundry-cc.openai.azure.com/openai/v1/responses
 }
 ```
 
-![The JSON body of a Responses API call, annotated. It contains the system instructions, the underwriter's question with the applicant's name, the retrieved chunk with the sentence "I am part of this document" plus its file name and page, and claims history returned by a tool call, all in plain text.](/uploads/foundry-residency-fig2.jpg)
+![The JSON body of a Responses API call, annotated. It contains the system instructions, the underwriter's question with the applicant's name, the retrieved chunk with the sentence "I am part of this document" plus its file name and page, and claims history returned by a tool call, all in plain text.](/uploads/foundry-residency-fig2.webp)
 
 Five things stand out once you see it on the wire:
 
@@ -168,7 +169,7 @@ az cognitiveservices account deployment create \
 
 The application code is identical apart from `base_url`, and the request body above is byte-for-byte the same under both. **The residency decision lives in a deployment property that never appears in a code review.** That's why it needs a policy instead of a line in a wiki.
 
-![The same request body sent to three deployment types. Standard processes it in your Azure geography, Toronto or Quebec City. Data Zone Standard processes it in the US, EU or APAC zone, and there is no Canadian zone. Global Standard processes it in any Azure region at the lowest price. Data at rest stays in your geography for all three.](/uploads/foundry-residency-fig3.jpg)
+![The same request body sent to three deployment types. Standard processes it in your Azure geography, Toronto or Quebec City. Data Zone Standard processes it in the US, EU or APAC zone, and there is no Canadian zone. Global Standard processes it in any Azure region at the lowest price. Data at rest stays in your geography for all three.](/uploads/foundry-residency-fig3.webp)
 
 ## Doesn't Microsoft keep a copy anyway?
 
@@ -217,7 +218,7 @@ A blanket ban trades the newest models and the lowest price for two models on th
 
 Classify every request, then route it. Canada is the default. Global is something a request earns.
 
-![Classify-then-route pattern. The app retrieves chunks that carry Purview labels, a classifier applies the highest label and a PII check, and an API Management gateway in Canada Central sends protected, personal or unlabelled requests to a Canada East deployment by default. Only unclassified or redacted requests from approved apps go to Global Standard. Azure Policy, allowed locations, Purview DLP and retention controls sit under every route.](/uploads/foundry-residency-fig4.jpg)
+![Classify-then-route pattern. The app retrieves chunks that carry Purview labels, a classifier applies the highest label and a PII check, and an API Management gateway in Canada Central sends protected, personal or unlabelled requests to a Canada East deployment by default. Only unclassified or redacted requests from approved apps go to Global Standard. Azure Policy, allowed locations, Purview DLP and retention controls sit under every route.](/uploads/foundry-residency-fig4.webp)
 
 **Two deployments, one name.** Put a Standard or PTU deployment in a Canada East resource and a Global Standard deployment in your Canada Central resource, and name both `chat`. A shared name lets the gateway swap backends without rewriting request bodies. Send all embeddings to Canada East; the text-embedding-3 models are available there, so your index doesn't change.
 

@@ -1,7 +1,9 @@
 ---
 title: "Entra Authenticates. Your Apps Authorize. That Gap Is Where Access Goes to Hide."
 date: "2026-06-19T06:00:00.000Z"
-excerpt: "A user leaves the sales team. Someone removes them from the \"Sales\" group in Entra. Clean off-boarding, ticket closed. Three weeks later, an audit fin…"
+excerpt: "Removing someone from an Entra group does not always remove their access in the app. This is the seam between authentication and authorization, where it bites, and how to see it in your own environment."
+topic: "Identity"
+series: "Identity architecture"
 image: "/uploads/grok_ebcbf156_70ec_49c9_a9a4_5b13451aef7d_7dcfc0bac1.jpg"
 ---
 A user leaves the sales team. Someone removes them from the "Sales" group in Entra. Clean off-boarding, ticket closed.
@@ -16,7 +18,7 @@ This is the third piece in a series on identity architecture. The [first article
 
 * * *
 
-### The line itself
+## The line itself
 
 The textbook distinction is simple. Authentication is proving who you are. Authorization is what you're allowed to do. Everyone's read that version.
 
@@ -32,9 +34,9 @@ Entra didn't make that second decision. It doesn't even know what the decision w
 
 * * *
 
-### What actually lives on each side
+## What actually lives on each side
 
-![grok-4b25f406-d8b5-467d-96c3-c9d951b8a5f4.jpg](/uploads/grok_4b25f406_d8b5_467d_96c3_c9d951b8a5f4_725afa9a72.jpg)
+![A login across two systems. Entra ID authenticates the user and issues a Sales-Team group claim. Salesforce receives it and applies its own profiles, permission sets and sharing rules. Entra owns the claim, and the app owns the permissions.](/uploads/grok_4b25f406_d8b5_467d_96c3_c9d951b8a5f4_725afa9a72.webp)
 
 Once you start sorting things into "entry" versus "past the threshold," the picture gets clearer, and a few surprises show up.
 
@@ -54,7 +56,7 @@ Conditional Access, SCIM, group claims: all still on the entry side. The authori
 
 * * *
 
-### Three places the gap bites
+## Three places the gap bites
 
 This isn't theoretical. The seam shows up in three specific, recurring ways.
 
@@ -74,9 +76,9 @@ All three trace to the same root. Entra acts on the claim. The app acts on its o
 
 * * *
 
-### How to actually see the gap
+## How to actually see the gap
 
-![grok-627bc19d-7a96-4b97-b07f-4ca2e11f3f3a.jpg](/uploads/grok_627bc19d_7a96_4b97_b07f_4ca2e11f3f3a_4cebb2dd0f.jpg)
+![Four steps to see the gap this quarter. Map high-risk groups to real app permissions, own the group-to-entitlement map, include app-side permissions in access reviews, and test deprovisioning by logging in to the app.](/uploads/grok_627bc19d_7a96_4b97_b07f_4ca2e11f3f3a_4cebb2dd0f.webp)
 
 The good news is that closing this doesn't require a new platform. It requires looking at the authorization side on purpose, because nothing does it for you automatically.
 
@@ -92,7 +94,7 @@ And test deprovisioning by checking the app, not the hub. Remove someone, then l
 
 * * *
 
-### None of this means Entra is the wrong hub
+## None of this means Entra is the wrong hub
 
 It's a genuinely strong one. The point isn't that Entra falls short. It's that Entra is doing exactly the job it's designed for, authentication and identity, and quietly handing the authorization question to every app downstream. The gap isn't a flaw in the product. It's a boundary that nobody tells you about until an audit does it for them.
 
