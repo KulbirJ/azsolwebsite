@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 474" width="1200" height="474" font-family="Geist, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Decide in daylight, not at 2 a.m.</title>
+<desc id="d">Three approval lanes: automatic, on-call alone, and escalate, with examples of each.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1b55b8"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#a33b12"/></marker></defs>
+<rect width="1200" height="474" fill="#ffffff"/>
+<text x="48" y="62" font-size="32" font-weight="600" fill="#0b1424" text-anchor="start">Decide in daylight, not at 2 a.m.</text>
+<rect x="48" y="104" width="352" height="330" rx="6" fill="#e6eefb" stroke="#1b55b8" stroke-width="2"/>
+<text x="76" y="152" font-size="28" font-weight="600" fill="#0b1424" text-anchor="start">Automatic</text>
+<text x="76" y="186" font-size="21" font-weight="600" fill="#1b55b8" text-anchor="start">Ships when tests pass</text>
+<circle cx="84" cy="235" r="5" fill="#1b55b8"/>
+<text x="102" y="242" font-size="21" font-weight="400" fill="#0b1424" text-anchor="start">OS security updates</text>
+<circle cx="84" cy="281" r="5" fill="#1b55b8"/>
+<text x="102" y="288" font-size="21" font-weight="400" fill="#0b1424" text-anchor="start">Dependency security fixes</text>
+<circle cx="84" cy="327" r="5" fill="#1b55b8"/>
+<text x="102" y="334" font-size="21" font-weight="400" fill="#0b1424" text-anchor="start">Base image rebuilds</text>
+<rect x="424" y="104" width="352" height="330" rx="6" fill="#e2f2f0" stroke="#0b6b63" stroke-width="2"/>
+<text x="452" y="152" font-size="28" font-weight="600" fill="#0b1424" text-anchor="start">On-call alone</text>
+<text x="452" y="186" font-size="21" font-weight="600" fill="#0b6b63" text-anchor="start">One person decides, now</text>
+<circle cx="460" cy="235" r="5" fill="#0b6b63"/>
+<text x="478" y="242" font-size="21" font-weight="400" fill="#0b1424" text-anchor="start">Isolate a host</text>
+<circle cx="460" cy="281" r="5" fill="#0b6b63"/>
+<text x="478" y="288" font-size="21" font-weight="400" fill="#0b1424" text-anchor="start">Revoke a session</text>
+<circle cx="460" cy="327" r="5" fill="#0b6b63"/>
+<text x="478" y="334" font-size="21" font-weight="400" fill="#0b1424" text-anchor="start">Disable a vulnerable feature</text>
+<circle cx="460" cy="373" r="5" fill="#0b6b63"/>
+<text x="478" y="380" font-size="21" font-weight="400" fill="#0b1424" text-anchor="start">Apply a vendor mitigation</text>
+<rect x="800" y="104" width="352" height="330" rx="6" fill="#fbeae3" stroke="#a33b12" stroke-width="2"/>
+<text x="828" y="152" font-size="28" font-weight="600" fill="#0b1424" text-anchor="start">Escalate</text>
+<text x="828" y="186" font-size="21" font-weight="600" fill="#a33b12" text-anchor="start">The business decides</text>
+<circle cx="836" cy="235" r="5" fill="#a33b12"/>
+<text x="854" y="242" font-size="21" font-weight="400" fill="#0b1424" text-anchor="start">Revenue service offline</text>
+<circle cx="836" cy="281" r="5" fill="#a33b12"/>
+<text x="854" y="288" font-size="21" font-weight="400" fill="#0b1424" text-anchor="start">Public service offline</text>
+<circle cx="836" cy="327" r="5" fill="#a33b12"/>
+<text x="854" y="334" font-size="21" font-weight="400" fill="#0b1424" text-anchor="start">Thresholds written</text>
+<text x="854" y="362" font-size="21" font-weight="400" fill="#0b1424" text-anchor="start">down ahead of time</text>
+</svg>

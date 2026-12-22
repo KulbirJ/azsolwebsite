@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 550" width="1200" height="550" font-family="Geist, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">The gap is the exposure</title>
+<desc id="d">One Drupal flaw was exploited about a day after its patch. The median time to fully resolve a known exploited vulnerability is 43 days.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1b55b8"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#a33b12"/></marker></defs>
+<rect width="1200" height="550" fill="#ffffff"/>
+<text x="48" y="62" font-size="32" font-weight="600" fill="#0b1424" text-anchor="start">The gap is the exposure</text>
+<text x="48" y="124" font-size="24" font-weight="600" fill="#0b1424" text-anchor="start">Attacker</text>
+<text x="48" y="154" font-size="20" font-weight="400" fill="#3c475a" text-anchor="start">A Drupal flaw, patched November 18, 2026, was exploited on live sites about a day later</text>
+<rect x="48" y="172" width="25.7" height="56" fill="#a33b12"/>
+<text x="89.67441860465117" y="208" font-size="24" font-weight="600" fill="#a33b12" text-anchor="start">About 1 day</text>
+<text x="48" y="290" font-size="24" font-weight="600" fill="#0b1424" text-anchor="start">Defender</text>
+<text x="48" y="320" font-size="20" font-weight="400" fill="#3c475a" text-anchor="start">Median time to fully resolve a known exploited vulnerability</text>
+<rect x="48" y="338" width="1104" height="56" fill="#e6eefb" stroke="#1b55b8" stroke-width="2"/>
+<rect x="48" y="338" width="25.7" height="56" fill="#1b55b8"/>
+<text x="600" y="374" font-size="22" font-weight="600" fill="#1b55b8" text-anchor="middle">43 days: ticket, triage, change board, window, deploy, verify</text>
+<path d="M73.7 432H1150" fill="none" stroke="#a33b12" stroke-width="2.5" marker-end="url(#aw)"/>
+<line x1="73.7" y1="420" x2="73.7" y2="444" stroke="#a33b12" stroke-width="2.5"/>
+<text x="600" y="470" font-size="26" font-weight="600" fill="#a33b12" text-anchor="middle">Exposure</text>
+<text x="48" y="520" font-size="18" font-weight="400" fill="#3c475a" text-anchor="start">Bars share one scale but measure different things. Sources: Drupal SA-CORE-2026-017, Verizon 2026 DBIR.</text>
+</svg>

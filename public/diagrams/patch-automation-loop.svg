@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 676" width="1200" height="676" font-family="Geist, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Machines run the loop, people hold the gates</title>
+<desc id="d">Detect, map to owner, prioritize, fix, test, deploy in rings, verify, and back to detect. Failed health checks roll back. People approve code changes and exceptions and accept residual risk.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1b55b8"/></marker><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#a33b12"/></marker></defs>
+<rect width="1200" height="676" fill="#ffffff"/>
+<text x="48" y="62" font-size="32" font-weight="600" fill="#0b1424" text-anchor="start">Machines run the loop, people hold the gates</text>
+<rect x="48" y="120" width="216" height="120" rx="6" fill="#e6eefb" stroke="#1b55b8" stroke-width="2"/>
+<text x="156.0" y="164" font-size="23" font-weight="600" fill="#0b1424" text-anchor="middle">Detect</text>
+<text x="156.0" y="194" font-size="19" font-weight="400" fill="#3c475a" text-anchor="middle">Reconcile inventory,</text>
+<text x="156.0" y="219" font-size="19" font-weight="400" fill="#3c475a" text-anchor="middle">scan for exposure</text>
+<rect x="344" y="120" width="216" height="120" rx="6" fill="#e6eefb" stroke="#1b55b8" stroke-width="2"/>
+<text x="452.0" y="164" font-size="23" font-weight="600" fill="#0b1424" text-anchor="middle">Map to owner</text>
+<text x="452.0" y="194" font-size="19" font-weight="400" fill="#3c475a" text-anchor="middle">Route each finding</text>
+<text x="452.0" y="219" font-size="19" font-weight="400" fill="#3c475a" text-anchor="middle">to a named person</text>
+<rect x="640" y="120" width="216" height="120" rx="6" fill="#e6eefb" stroke="#1b55b8" stroke-width="2"/>
+<text x="748.0" y="174" font-size="23" font-weight="600" fill="#0b1424" text-anchor="middle">Prioritize</text>
+<text x="748.0" y="206" font-size="19" font-weight="400" fill="#3c475a" text-anchor="middle">KEV, EPSS, SSVC</text>
+<rect x="936" y="120" width="216" height="120" rx="6" fill="#e6eefb" stroke="#1b55b8" stroke-width="2"/>
+<text x="1044.0" y="164" font-size="23" font-weight="600" fill="#0b1424" text-anchor="middle">Fix</text>
+<text x="1044.0" y="194" font-size="19" font-weight="400" fill="#3c475a" text-anchor="middle">Generate the patch</text>
+<text x="1044.0" y="219" font-size="19" font-weight="400" fill="#3c475a" text-anchor="middle">or pull request</text>
+<rect x="936" y="400" width="216" height="120" rx="6" fill="#e6eefb" stroke="#1b55b8" stroke-width="2"/>
+<text x="1044.0" y="444" font-size="23" font-weight="600" fill="#0b1424" text-anchor="middle">Test</text>
+<text x="1044.0" y="474" font-size="19" font-weight="400" fill="#3c475a" text-anchor="middle">Test suites and</text>
+<text x="1044.0" y="499" font-size="19" font-weight="400" fill="#3c475a" text-anchor="middle">health checks</text>
+<rect x="640" y="400" width="216" height="120" rx="6" fill="#e6eefb" stroke="#1b55b8" stroke-width="2"/>
+<text x="748.0" y="444" font-size="23" font-weight="600" fill="#0b1424" text-anchor="middle">Deploy in rings</text>
+<text x="748.0" y="474" font-size="19" font-weight="400" fill="#3c475a" text-anchor="middle">Halt automatically</text>
+<text x="748.0" y="499" font-size="19" font-weight="400" fill="#3c475a" text-anchor="middle">on failure</text>
+<rect x="344" y="400" width="216" height="120" rx="6" fill="#e6eefb" stroke="#1b55b8" stroke-width="2"/>
+<text x="452.0" y="444" font-size="23" font-weight="600" fill="#0b1424" text-anchor="middle">Verify</text>
+<text x="452.0" y="474" font-size="19" font-weight="400" fill="#3c475a" text-anchor="middle">Check the running</text>
+<text x="452.0" y="499" font-size="19" font-weight="400" fill="#3c475a" text-anchor="middle">system</text>
+<path d="M264 180H342" fill="none" stroke="#1b55b8" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M560 180H638" fill="none" stroke="#1b55b8" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M856 180H934" fill="none" stroke="#1b55b8" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M1086 240V398" fill="none" stroke="#1b55b8" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M936 460H858" fill="none" stroke="#1b55b8" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M640 460H562" fill="none" stroke="#1b55b8" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M344 460H156.0V242" fill="none" stroke="#1b55b8" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M748.0 400V320H986V242" fill="none" stroke="#a33b12" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#aw)"/>
+<text x="734.0" y="316" font-size="19" font-weight="600" fill="#a33b12" text-anchor="end">Health check fails:</text>
+<text x="734.0" y="341" font-size="19" font-weight="400" fill="#a33b12" text-anchor="end">roll back, then fix again</text>
+<rect x="936" y="560" width="216" height="76" rx="6" fill="#e2f2f0" stroke="#0b6b63" stroke-width="2"/>
+<text x="1044.0" y="592" font-size="19" font-weight="600" fill="#0b6b63" text-anchor="middle">Person approves</text>
+<text x="1044.0" y="617" font-size="19" font-weight="600" fill="#0b6b63" text-anchor="middle">code changes</text>
+<line x1="1044.0" y1="520" x2="1044.0" y2="560" stroke="#0b6b63" stroke-width="2.5"/>
+<rect x="640" y="560" width="216" height="76" rx="6" fill="#e2f2f0" stroke="#0b6b63" stroke-width="2"/>
+<text x="748.0" y="592" font-size="19" font-weight="600" fill="#0b6b63" text-anchor="middle">Person approves</text>
+<text x="748.0" y="617" font-size="19" font-weight="600" fill="#0b6b63" text-anchor="middle">exceptions</text>
+<line x1="748.0" y1="520" x2="748.0" y2="560" stroke="#0b6b63" stroke-width="2.5"/>
+<rect x="344" y="560" width="216" height="76" rx="6" fill="#e2f2f0" stroke="#0b6b63" stroke-width="2"/>
+<text x="452.0" y="592" font-size="19" font-weight="600" fill="#0b6b63" text-anchor="middle">Person accepts</text>
+<text x="452.0" y="617" font-size="19" font-weight="600" fill="#0b6b63" text-anchor="middle">residual risk</text>
+<line x1="452.0" y1="520" x2="452.0" y2="560" stroke="#0b6b63" stroke-width="2.5"/>
+<rect x="48" y="566" width="22" height="22" rx="4" fill="#e6eefb" stroke="#1b55b8" stroke-width="2"/>
+<text x="82" y="584" font-size="19" font-weight="400" fill="#3c475a" text-anchor="start">Machine step</text>
+<rect x="48" y="606" width="22" height="22" rx="4" fill="#e2f2f0" stroke="#0b6b63" stroke-width="2"/>
+<text x="82" y="624" font-size="19" font-weight="400" fill="#3c475a" text-anchor="start">Human decision</text>
+</svg>
