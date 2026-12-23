@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 0 744 736" width="1488" height="1472" font-family="Geist, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">The model sits in the middle, and code checks everything in and out</title>
+<desc id="d">Untrusted alerts, logs and emails pass through the Reading Room and the Evidence Bag to a model inside the Empty Room. Every request goes to the Gatekeeper, records are checked, and a person decides at the Front Desk.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#566176"/></marker></defs>
+<rect x="40" width="744" height="736" fill="#ffffff"/>
+<text x="56" y="34" font-size="17" font-weight="600" fill="#0b1424" text-anchor="start">The model sits in the middle, and code checks everything in and out</text>
+<rect x="104" y="56" width="632" height="40" rx="6" fill="#ffffff" stroke="#566176" stroke-width="1.25" stroke-dasharray="5 4"/>
+<text x="420" y="81" font-size="13.5" font-weight="400" fill="#0b1424" text-anchor="middle">Alerts, logs and emails: attackers write some of it</text>
+<rect x="104" y="240" width="632" height="108" rx="6" fill="#eef1f6" stroke="#566176" stroke-width="1.25"/>
+<rect x="104" y="500" width="632" height="108" rx="6" fill="#eef1f6" stroke="#566176" stroke-width="1.25"/>
+<text x="120" y="263" font-size="13.5" font-weight="600" fill="#0b1424" text-anchor="start">1 The Empty Room</text>
+<text x="720" y="263" font-size="12" font-weight="400" fill="#3c475a" text-anchor="end">no shell, no files, no web</text>
+<text x="120" y="523" font-size="13.5" font-weight="600" fill="#0b1424" text-anchor="start">Checks on what it records</text>
+<rect x="104" y="136" width="292" height="56" rx="6" fill="#ffffff" stroke="#566176" stroke-width="1.25"/>
+<text x="250.0" y="160" font-size="13.5" font-weight="600" fill="#0b1424" text-anchor="middle">5 The Reading Room</text>
+<text x="250.0" y="179" font-size="12" font-weight="400" fill="#3c475a" text-anchor="middle">read-only queries, with limits</text>
+<rect x="444" y="136" width="292" height="56" rx="6" fill="#ffffff" stroke="#566176" stroke-width="1.25"/>
+<text x="590.0" y="160" font-size="13.5" font-weight="600" fill="#0b1424" text-anchor="middle">4 The Evidence Bag</text>
+<text x="590.0" y="179" font-size="12" font-weight="400" fill="#3c475a" text-anchor="middle">sealed and labelled as untrusted data</text>
+<rect x="120" y="276" width="184" height="56" rx="6" fill="#ffffff" stroke="#566176" stroke-width="1.25"/>
+<text x="212.0" y="300" font-size="13.5" font-weight="600" fill="#0b1424" text-anchor="middle">2 The Sealed Orders</text>
+<text x="212.0" y="319" font-size="12" font-weight="400" fill="#3c475a" text-anchor="middle">approved text only</text>
+<rect x="328" y="276" width="184" height="56" rx="6" fill="#e6eefb" stroke="#1b55b8" stroke-width="2"/>
+<text x="420.0" y="300" font-size="13.5" font-weight="600" fill="#0b1424" text-anchor="middle">The model</text>
+<text x="420.0" y="319" font-size="12" font-weight="400" fill="#3c475a" text-anchor="middle">thinks, has no authority</text>
+<rect x="536" y="276" width="184" height="56" rx="6" fill="#ffffff" stroke="#566176" stroke-width="1.25"/>
+<text x="628.0" y="300" font-size="13.5" font-weight="600" fill="#0b1424" text-anchor="middle">3 The Vault</text>
+<text x="628.0" y="319" font-size="12" font-weight="400" fill="#3c475a" text-anchor="middle">credentials stay masked</text>
+<rect x="104" y="396" width="408" height="56" rx="6" fill="#ffffff" stroke="#566176" stroke-width="1.25"/>
+<text x="308.0" y="420" font-size="13.5" font-weight="600" fill="#0b1424" text-anchor="middle">6 The Gatekeeper</text>
+<text x="308.0" y="439" font-size="12" font-weight="400" fill="#3c475a" text-anchor="middle">kill switch, tool list, scope and budget on every call</text>
+<rect x="552" y="396" width="184" height="56" rx="6" fill="#ffffff" stroke="#566176" stroke-width="1.25"/>
+<text x="644.0" y="420" font-size="13.5" font-weight="600" fill="#0b1424" text-anchor="middle">10 The Expiring Licence</text>
+<text x="644.0" y="439" font-size="12" font-weight="400" fill="#3c475a" text-anchor="middle">how much it may do</text>
+<rect x="120" y="536" width="184" height="56" rx="6" fill="#ffffff" stroke="#566176" stroke-width="1.25"/>
+<text x="212.0" y="560" font-size="13.5" font-weight="600" fill="#0b1424" text-anchor="middle">7 The Safety Catch</text>
+<text x="212.0" y="579" font-size="12" font-weight="400" fill="#3c475a" text-anchor="middle">right targets only</text>
+<rect x="328" y="536" width="184" height="56" rx="6" fill="#ffffff" stroke="#566176" stroke-width="1.25"/>
+<text x="420.0" y="560" font-size="13.5" font-weight="600" fill="#0b1424" text-anchor="middle">8 The Strict Form</text>
+<text x="420.0" y="579" font-size="12" font-weight="400" fill="#3c475a" text-anchor="middle">fixed fields and values</text>
+<rect x="536" y="536" width="184" height="56" rx="6" fill="#ffffff" stroke="#566176" stroke-width="1.25"/>
+<text x="628.0" y="560" font-size="13.5" font-weight="600" fill="#0b1424" text-anchor="middle">9 The Fact Checker</text>
+<text x="628.0" y="579" font-size="12" font-weight="400" fill="#3c475a" text-anchor="middle">claims against the logs</text>
+<rect x="104" y="656" width="408" height="56" rx="6" fill="#ffffff" stroke="#566176" stroke-width="1.25"/>
+<text x="308.0" y="680" font-size="13.5" font-weight="600" fill="#0b1424" text-anchor="middle">11 The Front Desk</text>
+<text x="308.0" y="699" font-size="12" font-weight="400" fill="#3c475a" text-anchor="middle">a locked-down console that shows plain text</text>
+<rect x="552" y="656" width="184" height="56" rx="6" fill="#e6eefb" stroke="#1b55b8" stroke-width="2"/>
+<text x="644.0" y="680" font-size="13.5" font-weight="600" fill="#0b1424" text-anchor="middle">A person</text>
+<text x="644.0" y="699" font-size="12" font-weight="400" fill="#3c475a" text-anchor="middle">makes the decision</text>
+<path d="M250 96V136" fill="none" stroke="#566176" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M590 96V136" fill="none" stroke="#566176" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M396 164H444" fill="none" stroke="#566176" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M478 192V276" fill="none" stroke="#566176" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M304 304H328" fill="none" stroke="#566176" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M420 332V396" fill="none" stroke="#566176" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M552 424H512" fill="none" stroke="#566176" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M104 424H64V164H104" fill="none" stroke="#566176" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M420 452V500" fill="none" stroke="#566176" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M420 608V656" fill="none" stroke="#566176" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M512 684H552" fill="none" stroke="#566176" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M736 684H760V424H736" fill="none" stroke="#566176" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="74" y="221" font-size="12" font-weight="400" fill="#3c475a" text-anchor="start">allowed queries</text>
+<text x="430" y="377" font-size="12" font-weight="400" fill="#3c475a" text-anchor="start">every request</text>
+<text x="430" y="481" font-size="12" font-weight="400" fill="#3c475a" text-anchor="start">allowed records</text>
+<text x="750" y="481" font-size="12" font-weight="400" fill="#3c475a" text-anchor="end">a person grants autonomy</text>
+</svg>
