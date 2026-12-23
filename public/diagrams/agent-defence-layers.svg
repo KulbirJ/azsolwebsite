@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 728" width="1488" height="1456" font-family="Geist, 'Segoe UI', Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Eleven rings of code stand between the model and a real action</title>
+<desc id="d">An onion diagram. The model is at the core and has no authority. The rings around it, from the inside out, are: 1 The Empty Room, 2 The Sealed Orders, 3 The Vault, 4 The Evidence Bag, 5 The Reading Room, 6 The Gatekeeper, 7 The Safety Catch, 8 The Strict Form, 9 The Fact Checker, 10 The Expiring Licence, 11 The Front Desk.</desc>
+<rect width="744" height="728" fill="#ffffff"/>
+<text x="372" y="34" font-size="17" font-weight="600" fill="#0b1424" text-anchor="middle">Eleven rings of code stand between the model and a real action</text>
+<circle cx="372" cy="359" r="305" fill="#fbe0dc" stroke="#a33b12" stroke-width="1.25"/>
+<text x="372" y="82" font-size="13" font-weight="600" fill="#0b1424" text-anchor="middle">11 The Front Desk</text>
+<circle cx="372" cy="377" r="287" fill="#fbe0dc" stroke="#a33b12" stroke-width="1.25"/>
+<text x="372" y="118" font-size="13" font-weight="600" fill="#0b1424" text-anchor="middle">10 The Expiring Licence</text>
+<circle cx="372" cy="395" r="269" fill="#ece3f8" stroke="#6b3fa0" stroke-width="1.25"/>
+<text x="372" y="154" font-size="13" font-weight="600" fill="#0b1424" text-anchor="middle">9 The Fact Checker</text>
+<circle cx="372" cy="413" r="251" fill="#ece3f8" stroke="#6b3fa0" stroke-width="1.25"/>
+<text x="372" y="190" font-size="13" font-weight="600" fill="#0b1424" text-anchor="middle">8 The Strict Form</text>
+<circle cx="372" cy="431" r="233" fill="#fbe9d2" stroke="#a35f12" stroke-width="1.25"/>
+<text x="372" y="226" font-size="13" font-weight="600" fill="#0b1424" text-anchor="middle">7 The Safety Catch</text>
+<circle cx="372" cy="449" r="215" fill="#fbe9d2" stroke="#a35f12" stroke-width="1.25"/>
+<text x="372" y="262" font-size="13" font-weight="600" fill="#0b1424" text-anchor="middle">6 The Gatekeeper</text>
+<circle cx="372" cy="467" r="197" fill="#d9efec" stroke="#0b6b63" stroke-width="1.25"/>
+<text x="372" y="298" font-size="13" font-weight="600" fill="#0b1424" text-anchor="middle">5 The Reading Room</text>
+<circle cx="372" cy="485" r="179" fill="#d9efec" stroke="#0b6b63" stroke-width="1.25"/>
+<text x="372" y="334" font-size="13" font-weight="600" fill="#0b1424" text-anchor="middle">4 The Evidence Bag</text>
+<circle cx="372" cy="503" r="161" fill="#dbe7fb" stroke="#1b55b8" stroke-width="1.25"/>
+<text x="372" y="370" font-size="13" font-weight="600" fill="#0b1424" text-anchor="middle">3 The Vault</text>
+<circle cx="372" cy="521" r="143" fill="#dbe7fb" stroke="#1b55b8" stroke-width="1.25"/>
+<text x="372" y="406" font-size="13" font-weight="600" fill="#0b1424" text-anchor="middle">2 The Sealed Orders</text>
+<circle cx="372" cy="539" r="125" fill="#dbe7fb" stroke="#1b55b8" stroke-width="1.25"/>
+<text x="372" y="442" font-size="13" font-weight="600" fill="#0b1424" text-anchor="middle">1 The Empty Room</text>
+<circle cx="372" cy="557" r="107" fill="#0b1424"/>
+<text x="372" y="554" font-size="18" font-weight="600" fill="#ffffff" text-anchor="middle">The model</text>
+<text x="372" y="576" font-size="13" fill="#d3dae6" text-anchor="middle">thinks, has no authority</text>
+<rect x="92" y="690" width="14" height="14" rx="3" fill="#dbe7fb" stroke="#1b55b8" stroke-width="1.25"/><text x="114" y="702" font-size="13" fill="#3c475a">Setup</text>
+<rect x="212" y="690" width="14" height="14" rx="3" fill="#d9efec" stroke="#0b6b63" stroke-width="1.25"/><text x="234" y="702" font-size="13" fill="#3c475a">Input</text>
+<rect x="332" y="690" width="14" height="14" rx="3" fill="#fbe9d2" stroke="#a35f12" stroke-width="1.25"/><text x="354" y="702" font-size="13" fill="#3c475a">Action</text>
+<rect x="452" y="690" width="14" height="14" rx="3" fill="#ece3f8" stroke="#6b3fa0" stroke-width="1.25"/><text x="474" y="702" font-size="13" fill="#3c475a">Reporting</text>
+<rect x="572" y="690" width="14" height="14" rx="3" fill="#fbe0dc" stroke="#a33b12" stroke-width="1.25"/><text x="594" y="702" font-size="13" fill="#3c475a">Trust</text>
+</svg>
