@@ -21,9 +21,9 @@ So the model gets no authority of its own. It does the thinking, ordinary code d
 
 I gave each one a name, because people remember names better than control IDs. Here's how they fit together.
 
-![The model sits in the middle, and code checks everything in and out. Untrusted alerts, logs and emails pass through the Reading Room and the Evidence Bag to a model inside the Empty Room. Every request goes to the Gatekeeper, records are checked, and a person decides at the Front Desk.](/diagrams/agent-defence-layers.svg)
+![Eleven rings of code stand between the model and a real action. An onion diagram. The model is at the core and has no authority. The rings around it, from the inside out, are: 1 The Empty Room, 2 The Sealed Orders, 3 The Vault, 4 The Evidence Bag, 5 The Reading Room, 6 The Gatekeeper, 7 The Safety Catch, 8 The Strict Form, 9 The Fact Checker, 10 The Expiring Licence, 11 The Front Desk.](/diagrams/agent-defence-layers.svg)
 
-Untrusted data comes in at the top and a decision by a person comes out at the bottom. The model never touches either end directly. The numbers match the table below.
+The model sits at the core with no authority of its own. Each ring is a separate check, so when one fails, the others are still there. It's a simplified view, because not every action touches every ring. The numbers match the table below.
 
 | Layer | Name | What it stops | File |
 |---|---|---|---|
